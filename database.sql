@@ -1,0 +1,14 @@
+
+CREATE DATABASE IF NOT EXISTS project_db
+CHARACTER SET utf8mb4
+COLLATE utf8mb4_unicode_ci;
+
+USE project_db;
+
+CREATE TABLE IF NOT EXISTS member (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    phone VARCHAR(20) NOT NULL UNIQUE,
+    mail VARCHAR(150) NOT NULL,
+    passwd VARCHAR(255) NOT NULL
+);
