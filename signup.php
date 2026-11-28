@@ -120,6 +120,8 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
           content="width=device-width, initial-scale=1.0">
 
     <title>Inscription - Gestion des membres</title>
+    <link rel="icon" type="logo_bleu.png" href="logo_bleu.png">
+    <link rel="apple-touch-icon" href="logo_bleu.png">
 
     <link rel="stylesheet" href="style.css">
 </head>
